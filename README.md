@@ -1,5 +1,3 @@
-<img src="assets/banner.svg" alt="y.koc / ykoch006: software engineering, cloud systems, simulation" width="100%">
-
 ### hi, i'm yüksel
 
 final-year computer science student at the university of reading, graduating in 2027.
